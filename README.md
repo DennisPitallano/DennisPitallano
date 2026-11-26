@@ -67,10 +67,6 @@ Building web and mobile apps with .NET, TypeScript and modern JS frameworks.
 
 </div>
 
-## 🏆 GitHub Trophies
-
-![Trophies](https://github-profile-trophy.vercel.app/?username=DennisPitallano&theme=radical&no-frame=true&no-bg=true&margin-w=4)
-
 ## ✍️ Random Dev Quote
 
 ![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
